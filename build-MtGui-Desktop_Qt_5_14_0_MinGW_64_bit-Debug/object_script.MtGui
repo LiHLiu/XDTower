@@ -1,0 +1,12 @@
+main.o
+mainwindow.o
+monsterinfolist.o
+monsterinfolistitem.o
+mt.o
+storewindow.o
+variables.o
+qrc_mtgraphics.o
+moc_mainwindow.o
+moc_monsterinfolist.o
+moc_monsterinfolistitem.o
+moc_storewindow.o
